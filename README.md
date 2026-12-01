@@ -12,7 +12,7 @@ Kurulum gerektirmez; `index.html` dosyasını tarayıcıda açın.
 - [x] İş kuralları (`js/is-mantigi.js`): SGK indirimi, randevu çakışması, günlük limit, kritik stok
 - [x] Veri modeli ve örnek veriler (`js/veri.js`)
 - [x] Giriş ekranı ve rol bazlı yetkilendirme (`js/app.js`)
-- [ ] Doktor listesi (`js/views/doktorlar.js`)
+- [x] Doktor listesi (`js/views/doktorlar.js`)
 - [ ] Randevu alma (`js/views/randevu.js`)
 - [ ] Randevu takibi (`js/views/randevular.js`)
 - [ ] Reçete yazma ve görüntüleme (`js/views/recete.js`)
